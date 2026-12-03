@@ -34,7 +34,7 @@ function checkGate(text: string): { chars: number; lines: number } {
 
 const counts = checkGate(ENTRY_LINE);
 console.log(
-  `slogan OK: ${counts.chars} characters (gate ${MIN_CHARS}-${MAX_CHARS}), ${counts.lines} line`,
+  `slogan OK: ${counts.chars} characters (gate ${MIN_CHARS}-${MAX_CHARS}), ${counts.lines} line — code in, USDC out`,
 );
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
